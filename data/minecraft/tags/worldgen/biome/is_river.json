@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "privateyt:cold_river",
+    "privateyt:lukewarm_river",
+    "privateyt:warm_river"
+  ]
+}

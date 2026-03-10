@@ -1,0 +1,62 @@
+{
+  "privateyt:autumn_forest": {
+    "r": 224,
+    "g": 172,
+    "b": 29
+  },
+  "privateyt:cold_river": {
+    "r": 41,
+    "g": 143,
+    "b": 255
+  },
+  "privateyt:deep_warm_ocean": {
+    "r": 59,
+    "g": 0,
+    "b": 150
+  },
+  "privateyt:lukewarm_river": {
+    "r": 78,
+    "g": 33,
+    "b": 255
+  },
+  "privateyt:lukewarm_stony_shore": {
+    "r": 99,
+    "g": 96,
+    "b": 90
+  },
+  "privateyt:snowy_old_growth_pine_taiga": {
+    "r": 82,
+    "g": 94,
+    "b": 68
+  },
+  "privateyt:snowy_old_growth_spruce_taiga": {
+    "r": 95,
+    "g": 97,
+    "b": 78
+  },
+  "privateyt:snowy_stony_shore": {
+    "r": 82,
+    "g": 83,
+    "b": 99
+  },
+  "privateyt:temperate_stony_shore": {
+    "r": 82,
+    "g": 95,
+    "b": 97
+  },
+  "privateyt:tropical_beach": {
+    "r": 255,
+    "g": 247,
+    "b": 92
+  },
+  "privateyt:warm_river": {
+    "r": 116,
+    "g": 46,
+    "b": 255
+  },
+  "privateyt:warm_stony_shore": {
+    "r": 102,
+    "g": 96,
+    "b": 83
+  }
+}
