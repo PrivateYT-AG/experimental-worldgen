@@ -147,11 +147,11 @@
         },
         {
           "ticks": 13670,
-          "value": "#0f0f16"
+          "value": "#15151f"
         },
         {
           "ticks": 22330,
-          "value": "#0f0f16"
+          "value": "#15151f"
         }
       ],
       "modifier": "multiply"
@@ -188,11 +188,11 @@
         },
         {
           "ticks": 13670,
-          "value": "#000000"
+          "value": "#0f0f0f"
         },
         {
           "ticks": 22330,
-          "value": "#000000"
+          "value": "#0f0f0f"
         }
       ],
       "modifier": "multiply"
@@ -462,7 +462,8 @@
           "ticks": 23757,
           "value": "#b1e78733"
         }
-      ]
+      ],
+      "modifier": "multiply"
     }
   }
 }
