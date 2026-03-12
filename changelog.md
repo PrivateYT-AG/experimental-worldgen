@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.0] - 2026-03-12
+
+### Additions
+- (**Technical**) Added `dimension_type` to the data pack.
+
+### Changes
+- Removed sunset colors from deep dark, dripstone caves, lush caves, and deep dark.
+- Slightly brightened the sky and fog color during night
+
 ## [0.1.0] - 2025-12-12
 
 ### Additions
