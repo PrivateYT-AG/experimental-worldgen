@@ -18,7 +18,7 @@
       }
     },
     "minecraft:visual/sky_color": "#7ba4ff",
-    "minecraft:visual/water_fog_color": "#0084ff"
+    "minecraft:visual/water_fog_color": "#1165b0"
   },
   "carvers": [
     "minecraft:cave",
@@ -27,7 +27,7 @@
   ],
   "downfall": 0.5,
   "effects": {
-    "water_color": "#0084ff"
+    "water_color": "#1787d4"
   },
   "features": [
     [],
