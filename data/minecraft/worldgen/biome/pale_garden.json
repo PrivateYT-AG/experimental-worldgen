@@ -5,7 +5,8 @@
     "minecraft:visual/fog_end_distance": 512,
     "minecraft:visual/fog_color": "#817770",
     "minecraft:visual/sky_color": "#b9b9b9",
-    "minecraft:visual/water_fog_color": "#556980"
+    "minecraft:visual/water_fog_color": "#556980",
+    "minecraft:visual/sunrise_sunset_color": "#00000000"
   },
   "carvers": [
     "minecraft:cave",
